@@ -21,7 +21,7 @@ SITE_FILES = os.path.join(HERE, "..", "site", "files")
 
 REQUIRED = [C.NAME, C.EMAIL, C.PHONE, "benedictamoako.vercel.app", "linkedin.com/in/amoakoben",
             "github.com/primeyloa", "EDUCATION", "EXPERIENCE", "SKILLS"]
-FORBIDDEN = ["->", "yloa_nyame", "Umbrella", "multiple African countries", "&amp;", "&ndash;", "�"]
+FORBIDDEN = ["->", "yloa_nyame", "x.com/yloa", "Umbrella", "multiple African countries", "&amp;", "&ndash;", "�"]
 DATE_RANGE = re.compile(r"(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) \d{4}")
 
 

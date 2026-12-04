@@ -14,7 +14,7 @@ EMAIL = "amoakoben40@gmail.com"
 SITE = "https://benedictamoako.vercel.app"
 LINKEDIN = "https://linkedin.com/in/amoakoben"
 GITHUB = "https://github.com/primeyloa"
-X = "https://x.com/yloa"
+X = "https://x.com/primeyloa"
 SUBSTACK = "https://yloa.substack.com"
 
 # --------------------------------------------------------------------------
