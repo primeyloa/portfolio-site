@@ -1,4 +1,5 @@
-resume
+resume/*
+!resume/*.py
 resume_resources
 .claude
 site/images

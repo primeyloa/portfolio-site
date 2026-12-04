@@ -15,12 +15,23 @@ The site is a single static file. Easiest options:
 
 ## Editing content
 
-All content lives directly in `site/index.html` (sections: hero, about,
-experience, projects, research, contact). 
+- **Site:** everything lives in `site/index.html` (a bento-grid page: hero,
+  experience, projects with filters, research, education, community, contact).
+  The download buttons serve PDFs from `site/files/`.
+- **Resume & CV:** all facts live once in `resume/content.py`. Role-tailored
+  one-page resumes are defined in `content.ROLES`.
+
+```bash
+cd resume
+pip install reportlab pypdf
+python3 build_all.py   # builds 6 resumes + CV, runs ATS text checks, copies PDFs to site/files/
+```
+
+`build_all.py` fails if a resume goes past one page, or if the extracted text
+is missing contact details or contains leftover markup.
 
 ## Notes
 
-- Profile photo in the About section: `site/images/photo_2026-09-03_10-32-34.jpg`
-  (square-cropped via CSS; subtly desaturated, colour on hover).
+- Profile photo (hero tile): `site/images/photo_2026-09-03_10-31-32.jpg`.
 - Phone/email used across documents: amoakoben40@gmail.com · +233 50 572 2027.
 - Socials: GitHub primeyloa · LinkedIn amoakoben · X @yloa_nyame · Substack yloa.substack.com.
