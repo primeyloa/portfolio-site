@@ -152,17 +152,18 @@ EXPERIENCE = [
 PROJECTS = {
     "ferlance": {
         "title": "Ferlance &ndash; AI Business Intelligence for Ghanaian SMEs",
-        "role": "Software &amp; AI Engineer, team of 4",
+        "role": "Lead Software &amp; AI Engineer, team of 4",
         "dates": "Jul 2026 &ndash; Nov 2026",
         "stack": "Python, FastAPI, React, Vite, TypeScript, RAG, OpenAI gpt-oss, AWS",
-        "link": None,
+        "link": "https://13-48-56-28.sslip.io",
         "bullets": [
-            "Built the data and retrieval-augmented generation (RAG) pipelines behind "
+            "Built ~90% of the software as lead engineer: the FastAPI backend, React/"
+            "TypeScript frontend, ingestion for 5 file formats (incl. CSV and Excel), and "
+            "deployment on AWS.",
+            "Built the retrieval-augmented generation (RAG) pipeline behind "
             "&ldquo;Lance&rdquo;, an AI assistant that answers business questions from an "
             "SME&rsquo;s own sales sheets, Mobile Money alerts and stock counts using "
             "OpenAI gpt-oss models.",
-            "Owned deployment of the application on AWS; the platform ingests 5 file "
-            "formats including CSV and Excel through a FastAPI backend.",
         ],
         "short": "AI business-intelligence tool for Ghanaian SMEs. RAG assistant "
                  "&ldquo;Lance&rdquo; answers questions from sales sheets, Mobile Money "
@@ -442,8 +443,8 @@ ROLES = {
         "summary": (
             "Final-year Computer Science student (University of Ghana, CGPA 3.4) who ships "
             "AI products end-to-end: fine-tuned a vision-language model to ~91% accuracy, "
-            "shipped 6 backend features to 100+ users at Scholafrik, and built RAG "
-            "pipelines on AWS for Ferlance. Best Overall Student, FutureCode Cohort 2."
+            "shipped 6 backend features to 100+ users at Scholafrik, and led the build "
+            "of Ferlance, a RAG app on AWS. Best Overall Student, FutureCode Cohort 2."
         ),
         "skills": ["languages", "ml", "llm", "backend", "devops"],
         "projects": ["ferlance", "visorr", "causehive", "twicorpus"],
@@ -472,8 +473,8 @@ ROLES = {
             "Backend and full-stack engineer in the final year of a B.Sc. in Computer "
             "Science (University of Ghana, CGPA 3.4). Shipped 6 production features with "
             "REST APIs on Node.js/Express and PostgreSQL to 100+ users, led a Django "
-            "backend with Celery, Redis and Paystack, and deployed a FastAPI + RAG "
-            "application on AWS. Ships full products solo, from database schema to React/Next.js UI."
+            "backend with Celery, Redis and Paystack, and built most of a FastAPI + "
+            "RAG application deployed on AWS. Ships full products solo, from database schema to React/Next.js UI."
         ),
         "skills": ["languages", "backend", "data", "frontend", "devops"],
         "projects": ["ferlance", "visorr", "causehive", "servicehub"],
