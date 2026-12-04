@@ -1,6 +1,6 @@
 # portfolio-site
 
-Portfolio site for **Amoako Benedict Acheampong**.
+Portfolio site for **Benedict Amoako Acheampong**.
 
 **Live:** https://benedictamoako.vercel.app/ (deployed on Vercel — redeploy after
 pushing changes to `site/`).
@@ -34,4 +34,4 @@ is missing contact details or contains leftover markup.
 
 - Profile photo (hero tile): `site/images/photo_2026-09-03_10-31-32.jpg`.
 - Phone/email used across documents: amoakoben40@gmail.com · +233 50 572 2027.
-- Socials: GitHub primeyloa · LinkedIn amoakoben · X @yloa_nyame · Substack yloa.substack.com.
+- Socials: GitHub primeyloa · LinkedIn amoakoben · X @yloa · Substack yloa.substack.com.

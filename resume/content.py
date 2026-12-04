@@ -6,14 +6,15 @@ Text is ReportLab mini-markup (use &amp; for &, <b>, <i>, &ndash; etc.).
 Keep every claim verifiable: no numbers that have not been confirmed.
 """
 
-NAME = "Amoako Benedict Acheampong"
+NAME = "Benedict Amoako Acheampong"
+FILE_PREFIX = "Benedict_Amoako_Acheampong"
 LOCATION = "Accra, Ghana"
 PHONE = "+233 50 572 2027"
 EMAIL = "amoakoben40@gmail.com"
 SITE = "https://benedictamoako.vercel.app"
 LINKEDIN = "https://linkedin.com/in/amoakoben"
 GITHUB = "https://github.com/primeyloa"
-X = "https://x.com/yloa_nyame"
+X = "https://x.com/yloa"
 SUBSTACK = "https://yloa.substack.com"
 
 # --------------------------------------------------------------------------
@@ -115,7 +116,7 @@ EXPERIENCE = [
         "bullets": [
             "Fine-tuned Google MedGemma 4B, a vision-language model, with LoRA (Unsloth) "
             "to classify tropical skin diseases on dark (Fitzpatrick V&ndash;VI) skin "
-            "tones, reaching ~91% classification accuracy.",
+            "tones, reaching around 91% classification accuracy.",
             "Curated and enhanced a 2,000+ image medical dataset (bulk processing, "
             "quality enhancement, filtering) under tight GPU-memory constraints.",
             "Ran systematic checkpoint evaluation and integrated the final model into a "
@@ -125,7 +126,7 @@ EXPERIENCE = [
         "resume_bullets": [
             "Fine-tuned Google MedGemma 4B (vision-language model) with LoRA via Unsloth to "
             "classify tropical skin diseases on dark (Fitzpatrick V&ndash;VI) skin, "
-            "reaching ~91% accuracy.",
+            "reaching around 91% accuracy.",
             "Curated a 2,000+ image dataset under tight GPU-memory limits, evaluated "
             "checkpoints systematically and integrated the model into a mobile app.",
         ],
@@ -157,9 +158,9 @@ PROJECTS = {
         "stack": "Python, FastAPI, React, Vite, TypeScript, RAG, OpenAI gpt-oss, AWS",
         "link": "https://13-48-56-28.sslip.io",
         "bullets": [
-            "Built ~90% of the software as lead engineer: the FastAPI backend, React/"
-            "TypeScript frontend, ingestion for 5 file formats (incl. CSV and Excel), and "
-            "deployment on AWS.",
+            "Primary developer on a team of 4: built the FastAPI backend, React/TypeScript "
+            "frontend, ingestion for 5 file formats (incl. CSV and Excel), and deployment "
+            "on AWS.",
             "Built the retrieval-augmented generation (RAG) pipeline behind "
             "&ldquo;Lance&rdquo;, an AI assistant that answers business questions from an "
             "SME&rsquo;s own sales sheets, Mobile Money alerts and stock counts using "
@@ -360,9 +361,9 @@ RESEARCH_PROJECTS = [
         "venue": "Applied research, DISAL, Sep 2025 &ndash; Dec 2025",
         "link": None,
         "bullets": [
-            "LoRA fine-tuning of MedGemma 4B on a curated 2,000+ image dataset; ~91% "
-            "accuracy, with evaluation focused on reducing diagnostic bias for "
-            "Fitzpatrick V&ndash;VI skin.",
+            "LoRA fine-tuning of MedGemma 4B on a curated dermatology dataset, with "
+            "evaluation focused on reducing diagnostic bias for Fitzpatrick V&ndash;VI "
+            "skin.",
         ],
     },
 ]
@@ -385,10 +386,10 @@ LEADERSHIP = [
         "title": "Club Lead, Claude Builder Club",
         "org": "University of Ghana Chapter",
         "dates": "2026 &ndash; Present",
-        "short": "lead a 600+ member chapter; hosted 4 events (2 workshops, 2 meetings).",
+        "short": "lead the campus chapter, running workshops and meetups on building with AI.",
         "bullets": [
-            "Lead a 600+ member student chapter; hosted 4 events so far (2 hands-on "
-            "workshops, 2 community meetings) on building with AI.",
+            "Lead the University of Ghana chapter (600+ members), running hands-on "
+            "workshops and community meetups on building with AI.",
         ],
     },
     {
@@ -438,13 +439,14 @@ SPOKEN = "English (fluent), Twi (native)"
 # --------------------------------------------------------------------------
 ROLES = {
     "general": {
-        "file": "Benedict_Acheampong_Resume.pdf",
+        "file": f"{FILE_PREFIX}_Resume.pdf",
         "headline": "Software Engineer &middot; Machine Learning &amp; AI",
         "summary": (
-            "Final-year Computer Science student (University of Ghana, CGPA 3.4) who ships "
-            "AI products end-to-end: fine-tuned a vision-language model to ~91% accuracy, "
-            "shipped 6 backend features to 100+ users at Scholafrik, and led the build "
-            "of Ferlance, a RAG app on AWS. Best Overall Student, FutureCode Cohort 2."
+            "Final-year Computer Science student at the University of Ghana who builds AI "
+            "products end-to-end, from model fine-tuning and RAG pipelines to production "
+            "backends and deployment. Experience spans a remote backend engineering "
+            "internship, applied ML research, and leading the engineering of a deployed AI "
+            "product."
         ),
         "skills": ["languages", "ml", "llm", "backend", "devops"],
         "projects": ["ferlance", "visorr", "causehive", "twicorpus"],
@@ -452,14 +454,14 @@ ROLES = {
         "show_research": True,
     },
     "ml_ai_engineer": {
-        "file": "Benedict_Acheampong_Resume_ML_AI_Engineer.pdf",
+        "file": f"{FILE_PREFIX}_Resume_ML_AI_Engineer.pdf",
         "headline": "Machine Learning / AI Engineer",
         "summary": (
-            "Machine learning engineer in the final year of a B.Sc. in Computer Science "
-            "(University of Ghana, CGPA 3.4). Fine-tuned MedGemma 4B with LoRA on a "
-            "2,000+ image dataset to ~91% accuracy, built production RAG pipelines on "
-            "OpenAI gpt-oss deployed on AWS, and published research on bias in "
-            "content-moderation classifiers. Best Overall Student, FutureCode Cohort 2."
+            "Final-year Computer Science student focused on applied machine learning and "
+            "LLM systems: fine-tuning vision-language models, building retrieval-augmented "
+            "generation pipelines, and evaluating models for reliability and fairness. "
+            "Pairs research experience with the backend engineering needed to put models "
+            "into production."
         ),
         "skills": ["ml", "llm", "languages", "backend", "devops"],
         "projects": ["ferlance", "sentiment", "twicorpus", "visorr"],
@@ -467,14 +469,14 @@ ROLES = {
         "show_research": True,
     },
     "backend_fullstack": {
-        "file": "Benedict_Acheampong_Resume_Backend_Fullstack.pdf",
+        "file": f"{FILE_PREFIX}_Resume_Backend_Fullstack.pdf",
         "headline": "Backend / Full-Stack Engineer",
         "summary": (
-            "Backend and full-stack engineer in the final year of a B.Sc. in Computer "
-            "Science (University of Ghana, CGPA 3.4). Shipped 6 production features with "
-            "REST APIs on Node.js/Express and PostgreSQL to 100+ users, led a Django "
-            "backend with Celery, Redis and Paystack, and built most of a FastAPI + "
-            "RAG application deployed on AWS. Ships full products solo, from database schema to React/Next.js UI."
+            "Final-year Computer Science student and backend engineer experienced in API "
+            "design, data modelling, authentication and background processing across "
+            "Node.js/Express, Django and FastAPI with PostgreSQL. Comfortable owning a "
+            "product end-to-end, from database schema to React/Next.js frontend and cloud "
+            "deployment."
         ),
         "skills": ["languages", "backend", "data", "frontend", "devops"],
         "projects": ["ferlance", "visorr", "causehive", "servicehub"],
@@ -482,15 +484,14 @@ ROLES = {
         "show_research": False,
     },
     "ai_llm_researcher": {
-        "file": "Benedict_Acheampong_Resume_AI_LLM_Researcher.pdf",
+        "file": f"{FILE_PREFIX}_Resume_AI_LLM_Researcher.pdf",
         "headline": "AI / LLM Researcher",
         "summary": (
-            "AI researcher in the final year of a B.Sc. in Computer Science (University "
-            "of Ghana, CGPA 3.4), focused on fairness and low-resource settings. Sole "
-            "author of a preprint quantifying crisis-driven bias in content-moderation "
-            "classifiers; fine-tuned MedGemma 4B with LoRA to ~91% accuracy on dark "
-            "skin tones; built RAG systems on OpenAI gpt-oss and open-source NLP "
-            "resources for Twi."
+            "Final-year Computer Science student researching fairness and reliability in "
+            "NLP and vision-language models, with a focus on low-resource and underserved "
+            "settings. Sole author of a preprint on crisis-driven bias in content "
+            "moderation, with hands-on experience fine-tuning MedGemma and building RAG "
+            "systems."
         ),
         "skills": ["llm", "ml", "research", "languages", "backend"],
         "projects": ["ferlance", "twicorpus", "sentiment", "spindle"],
@@ -498,14 +499,14 @@ ROLES = {
         "show_research": True,
     },
     "research": {
-        "file": "Benedict_Acheampong_Resume_Research.pdf",
+        "file": f"{FILE_PREFIX}_Resume_Research.pdf",
         "headline": "Research &middot; Machine Learning &amp; NLP",
         "summary": (
-            "Computer Science researcher in the final year of a B.Sc. at the University "
-            "of Ghana (CGPA 3.4). Sole-author preprint on topic sensitivity and bias in "
-            "content moderation; applied research fine-tuning vision-language models for "
-            "underserved dermatology populations (~91% accuracy, 2,000+ images); "
-            "open-source corpora for the low-resource Twi language."
+            "Final-year Computer Science student with research interests in algorithmic "
+            "fairness, low-resource NLP and medical AI. Work includes a sole-author "
+            "preprint on topic sensitivity in content-moderation classifiers, applied "
+            "research on vision-language models for dark skin tones, and open-source "
+            "language resources for Twi."
         ),
         "skills": ["research", "ml", "llm", "languages", "devops"],
         "projects": ["twicorpus", "sentiment", "ferlance", "servicehub"],
@@ -513,14 +514,13 @@ ROLES = {
         "show_research": True,
     },
     "software_engineer": {
-        "file": "Benedict_Acheampong_Resume_Software_Engineer.pdf",
+        "file": f"{FILE_PREFIX}_Resume_Software_Engineer.pdf",
         "headline": "Software Engineer",
         "summary": (
-            "Software engineer in the final year of a B.Sc. in Computer Science "
-            "(University of Ghana, CGPA 3.4). Shipped 6 production features to 100+ users "
-            "in a TypeScript/Node.js/PostgreSQL codebase, built and deployed AI products "
-            "on AWS and Vercel, and launched Visorr solo. Strong foundation in data "
-            "structures and algorithms. Best Overall Student, FutureCode Cohort 2."
+            "Final-year Computer Science student and software engineer who has shipped "
+            "production features in a remote team, led the engineering of a deployed AI "
+            "product, and built and launched a full-stack application solo. Strong "
+            "grounding in data structures, algorithms and backend design."
         ),
         "skills": ["languages", "backend", "frontend", "data", "devops", "llm"],
         "projects": ["visorr", "ferlance", "causehive", "servicehub"],

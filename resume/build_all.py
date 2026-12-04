@@ -19,9 +19,9 @@ from pypdf import PdfReader
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE_FILES = os.path.join(HERE, "..", "site", "files")
 
-REQUIRED = [C.EMAIL, C.PHONE, "benedictamoako.vercel.app", "linkedin.com/in/amoakoben",
+REQUIRED = [C.NAME, C.EMAIL, C.PHONE, "benedictamoako.vercel.app", "linkedin.com/in/amoakoben",
             "github.com/primeyloa", "EDUCATION", "EXPERIENCE", "SKILLS"]
-FORBIDDEN = ["->", "Umbrella", "multiple African countries", "&amp;", "&ndash;", "�"]
+FORBIDDEN = ["->", "yloa_nyame", "Umbrella", "multiple African countries", "&amp;", "&ndash;", "�"]
 DATE_RANGE = re.compile(r"(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) \d{4}")
 
 
@@ -50,15 +50,19 @@ def main():
     ok = True
     for role in C.ROLES:
         ok &= check(make_resume.build(role), max_pages=1)
-    cv = os.path.join(HERE, "Benedict_Acheampong_CV.pdf")
+    cv = os.path.join(HERE, f"{C.FILE_PREFIX}_CV.pdf")
     build_pdf(cv, make_cv.story(), f"{C.NAME} - Curriculum Vitae", margins_mm=16)
     ok &= check(cv)
     if not ok:
         sys.exit("Some checks failed; site files not updated.")
     os.makedirs(SITE_FILES, exist_ok=True)
-    for role in C.ROLES:
-        shutil.copy(os.path.join(HERE, C.ROLES[role]["file"]), SITE_FILES)
-    shutil.copy(cv, SITE_FILES)
+    current = [C.ROLES[r]["file"] for r in C.ROLES] + [os.path.basename(cv)]
+    for f in os.listdir(SITE_FILES):          # drop PDFs left over from old names
+        if f.endswith(".pdf") and f not in current:
+            os.remove(os.path.join(SITE_FILES, f))
+            print(f"removed stale site/files/{f}")
+    for f in current:
+        shutil.copy(os.path.join(HERE, f), SITE_FILES)
     print(f"copied PDFs to {os.path.normpath(SITE_FILES)}")
 
 
